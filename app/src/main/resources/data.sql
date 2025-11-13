@@ -1,0 +1,4 @@
+-- Active: 1759596195285@@127.0.0.1@3306@todo_db
+CREATE DATABASE todo_db;
+
+DELETE FROM tasks;
